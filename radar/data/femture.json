@@ -2,6 +2,215 @@
   "radar": "femture",
   "editions": [
     {
+      "date": "2026-11-30",
+      "title": "O único texto de futurista sobre longevidade feminina é de outubro, e o capital chegou antes",
+      "lead": "Entre 31 de outubro e 30 de novembro, só dois dos nove futuristas monitorados publicaram itens datados: Peter Diamandis, com pelo menos oito episódios do Moonshots, e Gerd Leonhard, com um texto. Nenhum deles fala de saúde da mulher. A novidade da edição vem de uma releitura: as tendências de bem-estar 2027 da Lindsay Angelo, que em outubro não consegui abrir por inteiro, têm uma tendência inteira chamada \"a longevidade fica feminina\". No mesmo mês, uma empresa de telessaúde masculina levantou USD 228 mi para entrar em menopausa.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "O que saiu, e o que não saiu"
+        },
+        {
+          "type": "p",
+          "text": "Edição mensal, janela de 31/10 a 30/11. A tabela traz os nove nomes acompanhados, incluindo quem não publicou. Onde a página não mostra data, isso está dito."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Futurista",
+            "Janela",
+            "O que saiu"
+          ],
+          "rows": [
+            [
+              "[Peter Diamandis](https://podcasts.apple.com/us/podcast/moonshots-with-peter-diamandis/id1648228034)",
+              "Pelo menos oito episódios",
+              "O site diamandis.com/podcast continua parado no #298, de 03/10. Os episódios novos estão só no Apple Podcasts: #310 (11/11) e #311 (14/11) sobre a sucessão na NVIDIA, um episódio com Brett Adcock sobre robótica (16/11), um sobre o IPO da Anthropic (19/11), #314 (22/11), #315 (por volta de 25/11), #316, especial de Ação de Graças (por volta de 27/11), e #317, \"Can the GLP-1 Market Outpace the AI Market? Inside the Coming Longevity Boom\", com David Sinclair (por volta de 29/11). As três últimas datas são estimadas a partir do \"há X dias\" da página. Os episódios #299 a #309, #312 e #313 não apareceram e não estão confirmados."
+            ],
+            [
+              "[Gerd Leonhard](https://gerdleonhard.com/work/gerdleonhard-keynote-hr-ai-sofia-2026/)",
+              "Um texto",
+              "29/11, registro da palestra sobre RH, IA e trabalho feita em Sófia, na Bulgária, em 19/11. Defende que RH deve se concentrar em empatia, julgamento e propósito. Não menciona mulheres. O futuristgerd.com, para onde os textos antigos redirecionam, devolveu erro 403."
+            ],
+            [
+              "[Amy Webb e FTSG](https://ftsg.com/insights/)",
+              "Um texto sem data",
+              "\"Physical AI Can Make Your Business More Productive\", de Sam Jordan, apareceu na seção de insights sem data. O caminho da imagem sugere novembro, mas não está confirmado. O último item datado segue sendo de 08/10."
+            ],
+            [
+              "[Michio Kaku](https://mkaku.org)",
+              "Silêncio",
+              "O item mais recente segue sendo \"Kaku on Venus Moon\", de 11/09. A barra lateral do site exibe links de cassino online, sinal de que a página pode ter sido invadida."
+            ],
+            [
+              "[Ian Khan](https://iankhan.com)",
+              "Silêncio",
+              "O item datado mais recente segue sendo o relatório de imagem médica de agosto. O endereço /blog devolveu erro 404."
+            ],
+            [
+              "[Sohail Inayatullah (Metafuture)](https://www.metafuture.org)",
+              "Não confirmado",
+              "Página inicial e biblioteca sem nenhuma data. Não é possível separar o que é novo."
+            ],
+            [
+              "[Lindsay Angelo](https://lindsayangelo.com/thinkingcont/2026/10/6/top-wellness-trends-2027)",
+              "Silêncio na janela",
+              "Nada novo. Desta vez abri o texto completo das tendências de bem-estar 2027, que está fora da janela e é comentado abaixo. A página mostra a data de 01/10, e não 06/10 como dizia o endereço."
+            ],
+            [
+              "[Rohit Talwar e Fast Future](https://fastfuture.com/blog/)",
+              "Silêncio",
+              "O post datado mais recente do blog é de 09/11/2021. Rodapé de 2025."
+            ],
+            [
+              "[Ray Kurzweil](https://www.thekurzweillibrary.com)",
+              "Não confirmado",
+              "A Kurzweil Library não mostra datas. A busca por notícias de novembro devolveu um texto apresentado como de 18/11/2026 que, aberto, é de 05/07/2024. Nada de fonte primária na janela."
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "O que vale a leitura"
+        },
+        {
+          "type": "p",
+          "text": "O texto mais importante para o nosso recorte não é deste mês, e a edição de 30/10 registrou que eu não tinha conseguido ler o corpo dele. Em [The Top Nine Wellness Trends 2027](https://lindsayangelo.com/thinkingcont/2026/10/6/top-wellness-trends-2027), publicado em 01/10, Lindsay Angelo dedica a tendência 4 a mulheres: \"Longevity gets female, and it moves home\". A frase central é que o trabalho muda de \"gerenciar a menopausa\" para \"sustentar o tempo de vida saudável da mulher em cada década\", com treino de força, terapia hormonal e novos diagnósticos no centro. A tendência 7 acrescenta o esporte feminino à mesma onda."
+        },
+        {
+          "type": "p",
+          "text": "É a primeira vez, em todas as edições deste radar, que um dos nove futuristas coloca saúde da mulher de forma explícita como tendência. E vem de quem está mais perto do mercado de consumo de bem-estar, não de quem discute IA e tecnologia de fronteira. A pergunta que o texto não responde é a do recorte da Femture: longevidade feminina não é só menopausa e treino de força. Inclui osteoporose, doença cardiovascular depois dos 50, Alzheimer, que atinge mais mulheres, e doenças autoimunes. Nenhuma dessas aparece na lista."
+        },
+        {
+          "type": "p",
+          "text": "Do lado de Diamandis, o episódio #317, com David Sinclair, pergunta se o mercado de GLP-1 pode superar o de IA e fala em \"boom da longevidade\". Pela descrição, não há recorte por sexo. É o mesmo padrão das edições anteriores: a conversa sobre biologia e longevidade sem perguntar de quem é o corpo de referência, num mercado em que a Eli Lilly já anunciou, em setembro, que usaria a receita de GLP-1 para financiar saúde da mulher."
+        },
+        {
+          "type": "h2",
+          "text": "O contraponto que veio de fora do radar"
+        },
+        {
+          "type": "p",
+          "text": "Em 18/11, a [Hone Health](https://femtechinsider.com/hone-health-raises-228m-expands-womens-health-offering/), telessaúde americana que nasceu vendendo reposição de testosterona para homens, anunciou USD 228 mi (USD 28 mi de Série A e USD 200 mi de financiamento de crescimento do General Catalyst) e, junto, uma linha para mulheres com menopausa, PMOS e testosterona feminina. Na mesma janela, a Therabody comprou a tecnologia da Embr Labs para ondas de calor (18/11) e o fundo Cinven fechou a compra da Theramex, farmacêutica de menopausa e osteoporose, por cerca de EUR 2,6 bi (03/11). A tese de Lindsay Angelo já está sendo executada pelo capital, sem que os futuristas de tecnologia tenham chegado nela."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "2 de 9",
+              "label": "Futuristas com item datado na janela de 31/10 a 30/11: Diamandis e Gerd Leonhard"
+            },
+            {
+              "value": "0",
+              "label": "Itens publicados na janela que mencionam saúde da mulher, menopausa, oncologia feminina ou neurodivergência feminina"
+            },
+            {
+              "value": "1 de 9",
+              "label": "Tendências de bem-estar 2027 de Lindsay Angelo dedicada a mulheres, a primeira menção explícita de um futurista monitorado desde o início do radar"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "O que mudou em relação à edição de 30/10"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Correção: a edição de 30/10 disse que não sabia se as tendências de Lindsay Angelo incluíam mulher ou menopausa. Incluem, na tendência 4. A data correta do post é 01/10, não 06/10.",
+            "Peter Diamandis passou a publicar o Moonshots só fora do próprio site, que está parado em 03/10. Em outubro foram seis episódios contados, em novembro pelo menos oito.",
+            "A FTSG, que tinha voltado a publicar em setembro e outubro, não tem item datado em novembro.",
+            "Gerd Leonhard voltou a ter item com data (29/11), depois de um mês com itens sem data.",
+            "Michio Kaku segue parado em 11/09 e o site agora exibe links de spam. Kurzweil, Metafuture e Fast Future seguem sem nada datado.",
+            "O contraponto de outubro foi o decreto que criou uma divisão de saúde da mulher no NIH. O de novembro é de mercado: menopausa virou alvo de aquisições e de uma rodada de USD 228 mi."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "A leitura da Femture",
+          "text": "Pela primeira vez um futurista monitorado escreveu \"a longevidade fica feminina\", e foi a que olha para consumo, não para tecnologia. No mesmo mês, o dinheiro confirmou a tese: Hone, Therabody, Cinven e Ennogen compraram ou financiaram menopausa. O risco agora é o oposto do silêncio. Se longevidade feminina virar sinônimo de menopausa e reposição hormonal, ficam de fora osso, coração, cérebro e autoimunidade, exatamente as frentes em que a mulher é pior diagnosticada. Quem consulta pode ocupar essa definição antes que o mercado a feche."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Apple Podcasts, Moonshots with Peter Diamandis (episódios de novembro)",
+          "url": "https://podcasts.apple.com/us/podcast/moonshots-with-peter-diamandis/id1648228034"
+        },
+        {
+          "label": "Peter Diamandis, página de podcast (parada no #298, de 03/10/2026)",
+          "url": "https://www.diamandis.com/podcast"
+        },
+        {
+          "label": "Gerd Leonhard, página inicial",
+          "url": "https://www.gerdleonhard.com"
+        },
+        {
+          "label": "Gerd Leonhard, palestra em Sófia, publicada em 29/11/2026",
+          "url": "https://gerdleonhard.com/work/gerdleonhard-keynote-hr-ai-sofia-2026/"
+        },
+        {
+          "label": "Future Today Strategy Group, seção de insights",
+          "url": "https://ftsg.com/insights/"
+        },
+        {
+          "label": "Future Today Strategy Group, Physical AI e Experience Capital (sem data)",
+          "url": "https://ftsg.com/physical-ai-experience-capital/"
+        },
+        {
+          "label": "Michio Kaku, página inicial",
+          "url": "https://mkaku.org"
+        },
+        {
+          "label": "Ian Khan, site oficial",
+          "url": "https://iankhan.com"
+        },
+        {
+          "label": "Metafuture, página inicial",
+          "url": "https://www.metafuture.org"
+        },
+        {
+          "label": "Metafuture, biblioteca",
+          "url": "https://www.metafuture.org/resources/library/"
+        },
+        {
+          "label": "Lindsay Angelo, seção Thinking",
+          "url": "https://www.lindsayangelo.com/thinking"
+        },
+        {
+          "label": "Lindsay Angelo, The Top Nine Wellness Trends 2027, 01/10/2026",
+          "url": "https://lindsayangelo.com/thinkingcont/2026/10/6/top-wellness-trends-2027"
+        },
+        {
+          "label": "Fast Future, página inicial",
+          "url": "https://www.fastfuture.com"
+        },
+        {
+          "label": "Fast Future, blog",
+          "url": "https://fastfuture.com/blog/"
+        },
+        {
+          "label": "The Kurzweil Library",
+          "url": "https://www.thekurzweillibrary.com"
+        },
+        {
+          "label": "CO/AI, texto sobre Kurzweil de 05/07/2024 que a busca apresentou como novo",
+          "url": "https://getcoai.com/news/futurist-ray-kurzweil-stands-firm-on-prediction-to-merge-with-ai-in-his-lifetime"
+        },
+        {
+          "label": "Femtech Insider, Hone Health levanta USD 228 mi, 18/11/2026",
+          "url": "https://femtechinsider.com/hone-health-raises-228m-expands-womens-health-offering/"
+        },
+        {
+          "label": "Femtech Insider, Therabody compra tecnologia da Embr Labs, 18/11/2026",
+          "url": "https://femtechinsider.com/therabody-acquires-embr-labs-thermal-technology-expands-womens-health-investment/"
+        },
+        {
+          "label": "Femtech Insider, Cinven compra a Theramex, 03/11/2026",
+          "url": "https://femtechinsider.com/cinven-to-acquire-womens-health-drugmaker-theramex-for-2-6b/"
+        }
+      ]
+    },
+    {
       "date": "2026-10-30",
       "title": "Cinco semanas depois, o silêncio sobre saúde da mulher continua",
       "lead": "Entre 22 de setembro e 30 de outubro, os futuristas monitorados voltaram a publicar, mas nenhum título lido toca saúde da mulher. A FTSG soltou dois textos, Peter Diamandis retomou o podcast com seis episódios e Lindsay Angelo lançou as tendências de bem-estar de 2027. O único sinal de pauta próxima veio de fora: no radar de femtechs, o governo americano criou uma divisão de saúde da mulher no NIH em 20/10.",

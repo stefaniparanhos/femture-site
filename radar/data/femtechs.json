@@ -2,6 +2,548 @@
   "radar": "femtechs",
   "editions": [
     {
+      "date": "2026-11-30",
+      "title": "Menopausa virou alvo de aquisição, e o coração da mulher teve a primeira rodada do radar",
+      "lead": "Entre 31/10 e 30/11, o mundo teve nove rodadas de startup, cinco aquisições e uma aprovação relevante em saúde da mulher. A menopausa saiu do estágio de startup e entrou no de consolidação, com Theramex, Aspen, Tuune, Mayne Pharma e Embr Labs trocando de dono. Pela primeira vez neste radar, uma startup levantou capital para saúde cardiovascular da mulher, a alemã 80 Beats Medical. No Brasil e na América Latina, nenhum movimento de femtech confirmado na janela.",
+      "blocks": [
+        {
+          "type": "h2",
+          "text": "Quem levantou capital no mundo"
+        },
+        {
+          "type": "p",
+          "text": "Edição mensal, janela de 31/10 a 30/11. Tudo abaixo é novo em relação à edição de 30/10. O país de cada empresa foi confirmado na fonte indicada na seção de fontes. Onde não foi possível confirmar, está escrito. A FemTech World bloqueou o acesso automatizado em todas as páginas neste mês, então os itens dela foram checados em outras fontes."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Data",
+            "Empresa",
+            "País",
+            "O que faz",
+            "Movimento"
+          ],
+          "rows": [
+            [
+              "26/11",
+              "[SPCTR](https://www.dutchstartup.ai/en/news/spctr-raises-2-8-million-for-device-that-assesses-tumor-margins-during-breast)",
+              "Países Baixos (Utrecht e Groningen)",
+              "Equipamento óptico com IA que avalia as margens do tumor durante a cirurgia conservadora de mama",
+              "EUR 2,8 mi, rodada inicial, com o fundo VGZ Voorop in Zorg, Future Tech Ventures, NV NOM, anjos e o Fundo para uma Transição Justa da UE. Frente: oncologia"
+            ],
+            [
+              "25/11",
+              "[On the House](https://startupdaily.net/topic/funding/free-period-products-startup-on-the-house-raises-5-5-million-series-a)",
+              "Austrália (Brisbane)",
+              "Dispensers gratuitos de absorventes em banheiros públicos, pagos por publicidade na tela da máquina",
+              "AUD 5,5 mi, Série A liderada pela Purpose Ventures, avaliação pós-rodada de AUD 20,5 mi. Frente: menstrual"
+            ],
+            [
+              "25/11",
+              "[The Carry](https://femtechinsider.com/the-carry-secures-funding-to-scale-weighted-vests-for-women/)",
+              "Estados Unidos (Seattle)",
+              "Coletes com peso desenhados para o corpo feminino",
+              "Valor não divulgado, da Deep Blue Sports + Entertainment. Frente: longevidade feminina. A fonte não fala em densidade óssea, então não conto como osteoporose"
+            ],
+            [
+              "20/11",
+              "[Stripes Beauty](https://femtechinsider.com/naomi-watts-stripes-beauty-raises-5m-to-scale-menopause-product-line/)",
+              "Não confirmei (fontes divergem entre Beverly Hills e Emeryville, na Califórnia)",
+              "Marca de Naomi Watts com cosméticos e suplementos para menopausa, e uma goma de libido sem hormônios",
+              "USD 5 mi, da Jibe Ventures e da L Catterton. Frente: menopausa e sexual"
+            ],
+            [
+              "18/11",
+              "[Hone Health](https://femtechinsider.com/hone-health-raises-228m-expands-womens-health-offering/)",
+              "Estados Unidos (Nova York, segundo o perfil da empresa no Built In)",
+              "Telessaúde com exames de biomarcadores, nascida em testosterona masculina e agora com linha para mulheres",
+              "USD 228 mi: USD 28 mi de Série A liderada pela MarcyPen e USD 200 mi do fundo Customer Value do General Catalyst. Lança atendimento para PMOS, menopausa e testosterona feminina. Frente: menopausa e longevidade feminina"
+            ],
+            [
+              "12/11",
+              "[80 Beats Medical](https://femtechinsider.com/80-beats-medical-secures-e2-4m-for-womens-cardiovascular-diagnostics/)",
+              "Alemanha (Berlim)",
+              "Vicorder, teste vascular portátil com manguito de pressão que mede marcadores cardiovasculares em minutos, começando pela gravidez",
+              "EUR 2,4 mi, seed com dinheiro privado e público, investidores não nomeados. Frente: coração e gravidez"
+            ],
+            [
+              "10/11",
+              "[Nanopath](https://femtechinsider.com/nanopath-secures-25m-series-b-to-scale-rapid-vaginal-diagnostics/)",
+              "Estados Unidos (Cambridge, Massachusetts)",
+              "Teste no consultório que diagnostica vaginite em cerca de 15 minutos por biossensor óptico",
+              "USD 25 mi, Série B (USD 2 mi não dilutivos), coliderada pela Norwest e pela SV Health Investors, com Labcorp Venture Fund. Frente: vaginal"
+            ],
+            [
+              "05/11",
+              "[Nayara](https://femtechinsider.com/nayara-raises-funding-to-scale-ai-health-agent-for-breast-cancer/)",
+              "Reino Unido",
+              "Assistente de IA para pacientes com câncer de mama: preparo de consulta, adesão a remédios, apoio emocional e alerta à equipe",
+              "Pré-seed, valor não divulgado, liderado pela SFC Capital. Frente: oncologia"
+            ],
+            [
+              "03/11",
+              "[Bloume Health](https://www.futurefemhealth.com/p/bloume-health-launches-digital-clinic)",
+              "Reino Unido",
+              "Clínica digital para dor pélvica crônica, vulvodínia, vaginismo e endometriose, com ginecologia, terapia psicossexual e grupos",
+              "Lançamento com mais de GBP 215 mil da Innovate UK e de anjos. Frente: dor crônica, sexual e menstrual"
+            ]
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Aquisições, lançamentos e aprovações"
+        },
+        {
+          "type": "table",
+          "head": [
+            "Data",
+            "Empresa",
+            "País",
+            "Movimento"
+          ],
+          "rows": [
+            [
+              "03/11",
+              "[Theramex](https://femtechinsider.com/cinven-to-acquire-womens-health-drugmaker-theramex-for-2-6b/)",
+              "Reino Unido (Londres)",
+              "Farmacêutica de menopausa, osteoporose, contracepção e fertilidade comprada pelo fundo Cinven por cerca de EUR 2,6 bi, de Carlyle e PAI. Frente: menopausa e ossos"
+            ],
+            [
+              "03/11",
+              "[Ennogen e Aspen](https://femtechinsider.com/ennogen-acquires-aspens-european-womens-health-business-for-220m/)",
+              "Ennogen: Reino Unido. Aspen: África do Sul",
+              "Ennogen compra o negócio europeu de saúde da mulher da Aspen, incluindo o Ovestin, por USD 220 mi. Frente: menopausa"
+            ],
+            [
+              "06/11",
+              "[Fertifa e Tuune](https://femtechinsider.com/fertifa-acquires-tuune-to-expand-womens-health-benefits-platform/)",
+              "Reino Unido (Londres, as duas)",
+              "Plataforma de benefícios corporativos compra a Tuune, de apoio à decisão clínica em condições hormonais, valor não divulgado. Frente: menopausa, menstrual e saúde ocupacional"
+            ],
+            [
+              "09/11",
+              "[Helium Health](https://femtechinsider.com/google-backs-helium-healths-ai-powered-maternal-healthcare-initiative/)",
+              "Nigéria (Lagos)",
+              "USD 2,5 mi do Google.org para o HeliumMum, ferramenta de IA para pré-natal em quatro estados nigerianos. Frente: reprodutivo"
+            ],
+            [
+              "12/11",
+              "[Eir Accelerator](https://femtechinsider.com/eir-accelerator-selects-15-womens-health-startups-for-inaugural-cohort/)",
+              "Finlândia (programa). Startups de seis países, não confirmei cada uma",
+              "Primeira turma com 15 startups, entre elas DecipHER Women, WomenX Biotech e EloCare"
+            ],
+            [
+              "17/11",
+              "[Mayne Pharma](https://femtechinsider.com/gedeon-richter-to-acquire-mayne-pharma-for-a604m-expands-us-womens-health-business/)",
+              "Austrália. Compradora, Gedeon Richter: Hungria",
+              "Compra por AUD 604 mi em dinheiro. Mayne vende contraceptivos e terapia hormonal da menopausa. Frente: reprodutivo e menopausa"
+            ],
+            [
+              "17/11",
+              "[Natural Cycles](https://femtechinsider.com/natural-cycles-launches-smart-ring-nextgen-wearable-band/)",
+              "Suécia (Estocolmo)",
+              "Lança o anel NC° Ring e a pulseira NC° Band 2. Frente: reprodutivo"
+            ],
+            [
+              "17/11",
+              "[Béa Fertility](https://femtechinsider.com/bea-at-home-fertility-care-with-medicated-cycles/)",
+              "Reino Unido (Londres)",
+              "Passa a oferecer ciclos com letrozol no kit de inseminação domiciliar nos Estados Unidos. Frente: reprodutivo"
+            ],
+            [
+              "17/11",
+              "[Calla Lily Clinical Care](https://www.news-medical.net/news/20261117/Calla-Lily-Clinical-Care-awarded-Innovate-UK-grant-to-expand-Callavid-platform-for-vaginal-microbiome-health.aspx)",
+              "Reino Unido",
+              "GBP 700 mil da Innovate UK para levar a plataforma vaginal Callavid a probióticos. Frente: vaginal"
+            ],
+            [
+              "18/11",
+              "[Embr Labs](https://femtechinsider.com/therabody-acquires-embr-labs-thermal-technology-expands-womens-health-investment/)",
+              "Não confirmei (fundada no MIT, Estados Unidos). Compradora, Therabody: comunicado de Los Angeles",
+              "Therabody compra a propriedade intelectual do Embr Wave, pulseira que resfria para aliviar ondas de calor. Frente: menopausa"
+            ],
+            [
+              "20 a 23/11",
+              "[Genentech e Roche, Wilserdly](https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years)",
+              "Não confirmei a sede em fonte",
+              "FDA aprova a primeira nova terapia hormonal para câncer de mama inicial RE+/HER2- em mais de 20 anos. Dia exato não confirmado. Frente: oncologia"
+            ],
+            [
+              "23/11",
+              "[Vire Health](https://femtechinsider.com/vire-health-launches-womens-health-wearable-backed-by-oura-founders/)",
+              "Finlândia (spin-off da LUT University)",
+              "Lança o Vire Clip, sensor de temperatura usado na cintura para ciclo e perimenopausa, com apoio dos fundadores da Oura. Frente: menstrual e menopausa"
+            ],
+            [
+              "24/11",
+              "[Enya Health](https://femtechinsider.com/enya-health-secures-funding-to-develop-womens-health-smart-ring/)",
+              "Dinamarca",
+              "DKK 1 mi (cerca de USD 145 mil) do Innobooster para um anel em formato de joia que acompanha o ciclo. Frente: menstrual"
+            ],
+            [
+              "30/11",
+              "[LaevaCare](https://techsavvy.media/en/femtech-startup-gets-the-green-light-for-a-clinical-trial-in-the-delivery-room/)",
+              "Dinamarca (Aarhus)",
+              "Aprovação de ensaio clínico com o Hospital Universitário de Aarhus para roupa íntima e almofada de suporte do assoalho pélvico no pós-parto, a partir de dezembro. Frente: assoalho pélvico"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Fora das tabelas, por falta de dado completo: a fusão de Sapphiros e binx health na Onvaro (04/11, diagnóstico de IST), a compra da Counsel Health pela Oura por USD 625 mi (semana de 09/11, sem recorte feminino), a parceria entre Vira Health e Bupa Global (semana de 09/11, sem fonte independente) e o lançamento do fundo Starfire Ventures, de Serena Williams, com meta de USD 200 mi (16/11). Do lado filantrópico, a Gates Foundation anunciou USD 1 bi (20/11) e a Wellcome Leap abriu, com a Pivotal, um programa de USD 50 mi para doenças autoimunes (25/11)."
+        },
+        {
+          "type": "h2",
+          "text": "O que apareceu fora do reprodutivo"
+        },
+        {
+          "type": "p",
+          "text": "O recorte do radar inclui qualquer condição que afeta mulheres de forma exclusiva, mais frequente ou pior diagnosticada. Neste mês, três frentes que estavam vazias receberam algo."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Coração.** A [80 Beats Medical](https://femtechinsider.com/80-beats-medical-secures-e2-4m-for-womens-cardiovascular-diagnostics/), de Berlim, é a primeira rodada de startup em saúde cardiovascular da mulher registrada por este radar. Começa pela gravidez, onde pré-eclâmpsia antecipa risco cardíaco futuro.",
+            "**Dor crônica.** A [Bloume Health](https://www.futurefemhealth.com/p/bloume-health-launches-digital-clinic) trata dor pélvica crônica, uma das condições mais subdiagnosticadas da lista. O dinheiro, porém, é edital público e anjo, não fundo.",
+            "**Ossos.** A osteoporose apareceu por aquisição, não por startup: a Theramex tem a frente no portfólio e foi comprada pela Cinven.",
+            "**Autoimunes.** Só pesquisa, com o programa de USD 50 mi da Wellcome Leap e da Pivotal. Nenhuma startup."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Seguem sem nenhuma rodada de startup na janela: saúde mental e cérebro (depressão pós-parto, Alzheimer, enxaqueca, AVC), TDAH e autismo em mulheres, fibromialgia, cuidado e carga mental, saúde ocupacional, câncer de ovário e de colo do útero, endometriose e miomas como produto principal, e fertilidade, que só teve lançamento e aquisição."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "value": "9",
+              "label": "Rodadas ou captações de startup no mundo entre 31/10 e 30/11"
+            },
+            {
+              "value": "5",
+              "label": "Aquisições ligadas a menopausa ou terapia hormonal: Theramex, Aspen, Tuune, Mayne Pharma e Embr Labs"
+            },
+            {
+              "value": "0",
+              "label": "Movimentos de femtech confirmados no Brasil e na América Latina na janela"
+            }
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "Brasil e América Latina"
+        },
+        {
+          "type": "p",
+          "text": "Pela segunda edição seguida, não encontrei nenhum movimento de femtech confirmado no Brasil entre 31/10 e 30/11. Na América Latina também não. Não preenchi o bloco com notícia antiga."
+        },
+        {
+          "type": "p",
+          "text": "O que apareceu e não conta como movimento:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "[Salva Health](https://contxto.com/en/healthtech/three-colombian-healthtech-founders-arent-waiting-for-the-countrys-struggling-insurers-to-pay/), Colômbia (confirmado pelo [El Tiempo](https://www.eltiempo.com/salud/la-startup-colombiana-salva-health-lleva-su-tecnologia-para-detectar-riesgo-de-cancer-de-mama-a-competencia-global-como-funciona-su-dispositivo-3492546)). Dispositivo portátil com IA que indica risco de câncer de mama em menos de 10 minutos, sem radiação. Frente: oncologia. Em 20/11 foi perfilada pelo Contxto, sem rodada, aprovação ou contrato novo.",
+            "[Hormony](https://news.jointly.mx/hormony-startup-chihuahua-startup-world-cup-silicon-valley-2026/), México (Chihuahua). Teste de saliva para hormônios femininos. Classificou-se em 24/09 para a final do Startup World Cup, de 04 a 06/11 em São Francisco. Não achei fonte que confirme a participação nem resultado.",
+            "[FemTech 2026 da Baja Califórnia](https://ggnorth.com/2026/11/femtech-2026-brings-medical-device-investors-to-baja/), México, lançado pelo governo estadual em 03/11 para atrair investimento em dispositivos de saúde da mulher. Nenhuma empresa nomeada."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Duas empresas da região se mexeram dentro da janela da edição anterior e eu não as encontrei em 30/10. Registro aqui como correção, não como novidade:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "[Autris](https://startupi.com.br/residuo-da-cadeia-do-cacau-e-transformado-em-insumo-biotecnologico-para-a-saude-feminina-na-amazonia/), Brasil (Santarém, Pará). Sabonete íntimo funcional com lactobacilo isolado da polpa do cacau, desenvolvido com a unidade Embrapii G-Bioforest. Registro na Anvisa noticiado em 11/10. Frente: vaginal.",
+            "[Neopausia](https://ecosistemastartup.com/?p=125440), Chile. Clínica digital de menopausa. Venceu o Prêmio Innovadoras en Salud 2026 na categoria empresas, em 15/10. Frente: menopausa."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Onde procurei, e o que cada fonte deu:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "**Distrito**: cerca de 18 posts de novembro no blog, todos de IA e empresas. O endereço materiais.distrito.me/report redireciona para a página inicial, onde o único relatório é de IA para RH.",
+            "**startups.com.br** (página inicial e editoria Femtech): nada novo. A editoria segue com Plinq, Raquel Menopausa, Feel, See Me e Plenapausa, todos anteriores.",
+            "**Startupi**: só a Autris, de outubro. Nada de novembro em saúde da mulher.",
+            "**Abstartups**: página institucional, sem notícias datadas.",
+            "**Exame** (PME e Negócios): nada relevante. A busca por femtech mostrou uma linha de menopausa da Avon, de grande empresa e sem data exata.",
+            "**NeoFeed**: nada de saúde da mulher. Uma matéria de 29/11 sobre bem-estar não pôde ser aberta inteira.",
+            "**Brazil Journal**: nada. O item de saúde mais próximo foi sobre o CEO do Fleury (22/11).",
+            "**Bloomberg Línea Brasil**: nada de saúde da mulher.",
+            "**Contxto**: só o perfil das healthtechs colombianas de 20/11.",
+            "**LAVCA**: nada de saúde da mulher. O item de saúde foi a compra do Smart Hospital pela Opy Health (19/11, Brasil, hospitalar).",
+            "**Pequenas Empresas e Grandes Negócios**: o site não pôde ser aberto pela ferramenta de leitura.",
+            "**Buscas** em português e espanhol por femtech, saúde da mulher, healthtech feminina, startup saúde da mulher, ginecologia digital, menopausa, climatério, endometriose, TDAH mulheres e salud femenina: nenhum movimento novo na janela."
+          ]
+        },
+        {
+          "type": "h2",
+          "text": "O que mudou em relação à edição de 30/10"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Menopausa passou de rodadas de plataforma (Allara, NABTA, Flouria em outubro) para aquisições: cinco negócios em novembro, somando mais de USD 3 bi entre Theramex, Aspen e Mayne Pharma.",
+            "Entrou a primeira startup de coração da mulher no radar, a 80 Beats Medical. A lacuna de outubro em cardiovascular feminino foi parcialmente preenchida.",
+            "Oncologia de mama mudou de natureza: em outubro era dinheiro filantrópico e acadêmico. Em novembro, duas startups (SPCTR e Nayara) e uma aprovação do FDA.",
+            "Fertilidade, que dominava as edições de setembro, não teve nenhuma rodada de startup em novembro.",
+            "Nenhuma das empresas de outubro voltou com movimento novo.",
+            "Brasil e América Latina: segunda edição seguida sem movimento na janela. Duas correções de outubro entraram (Autris e Neopausia).",
+            "A FemTech World, lida normalmente em outubro, bloqueou o acesso automatizado neste mês."
+          ]
+        },
+        {
+          "type": "callout",
+          "title": "A leitura da Femture",
+          "text": "Quando grandes fundos e farmacêuticas começam a comprar ativos de menopausa, a janela para startups nessa frente fica mais estreita e mais cara. O espaço aberto se desloca para o que ninguém comprou ainda: coração, dor crônica, autoimunes, neurodivergência. Em novembro, a única startup de coração veio de Berlim e a de dor pélvica veio de Londres, com dinheiro público. O Brasil passou mais um mês sem movimento, mas tem matéria-prima: a Autris mostrou em outubro que biotecnologia amazônica pode virar produto de saúde íntima com registro na Anvisa. Falta capital que olhe para isso."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Femtech Insider, categoria Investimento",
+          "url": "https://femtechinsider.com/category/investment/"
+        },
+        {
+          "label": "Femtech Insider, Nayara, 05/11/2026",
+          "url": "https://femtechinsider.com/nayara-raises-funding-to-scale-ai-health-agent-for-breast-cancer/"
+        },
+        {
+          "label": "tech.eu, SFC Capital investe na Nayara, 05/11/2026",
+          "url": "https://tech.eu/2026/11/05/sfc-capital-backs-nayaras-ai-platform-for-patient-care/"
+        },
+        {
+          "label": "Femtech Insider, Nanopath, 10/11/2026",
+          "url": "https://femtechinsider.com/nanopath-secures-25m-series-b-to-scale-rapid-vaginal-diagnostics/"
+        },
+        {
+          "label": "PR Newswire, Nanopath anuncia Série B",
+          "url": "https://www.prnewswire.com/news-releases/nanopath-announces-25-million-series-b-financing-to-advance-molecular-testing-for-womens-health-302934485.html"
+        },
+        {
+          "label": "Femtech Insider, 80 Beats Medical, 12/11/2026",
+          "url": "https://femtechinsider.com/80-beats-medical-secures-e2-4m-for-womens-cardiovascular-diagnostics/"
+        },
+        {
+          "label": "Femtech Insider, Hone Health, 18/11/2026",
+          "url": "https://femtechinsider.com/hone-health-raises-228m-expands-womens-health-offering/"
+        },
+        {
+          "label": "Built In, perfil da Hone Health (sede)",
+          "url": "https://builtin.com/company/hone-health-1"
+        },
+        {
+          "label": "Femtech Insider, Stripes Beauty, 20/11/2026",
+          "url": "https://femtechinsider.com/naomi-watts-stripes-beauty-raises-5m-to-scale-menopause-product-line/"
+        },
+        {
+          "label": "Beauty Independent, Stripes Beauty",
+          "url": "https://orbit.beautyindependent.com/article/stripes-beauty-raises-5m-gruns-sexual-wellness"
+        },
+        {
+          "label": "Startup Daily, On the House, 25/11/2026",
+          "url": "https://startupdaily.net/topic/funding/free-period-products-startup-on-the-house-raises-5-5-million-series-a"
+        },
+        {
+          "label": "Femtech Insider, The Carry, 25/11/2026",
+          "url": "https://femtechinsider.com/the-carry-secures-funding-to-scale-weighted-vests-for-women/"
+        },
+        {
+          "label": "Seattle Magazine, The Carry (sede)",
+          "url": "https://seattlemag.com/lifestyle/health-wellness/seattle-founders-rethink-the-weighted-vest/"
+        },
+        {
+          "label": "DutchStartup, SPCTR, 26/11/2026",
+          "url": "https://www.dutchstartup.ai/en/news/spctr-raises-2-8-million-for-device-that-assesses-tumor-margins-during-breast"
+        },
+        {
+          "label": "IO+, SPCTR",
+          "url": "https://ioplus.nl/en/posts/dutch-startup-spctr-raises-28m-for-ai-guided-cancer-surgery"
+        },
+        {
+          "label": "FutureFemHealth, Bloume Health, 03/11/2026",
+          "url": "https://www.futurefemhealth.com/p/bloume-health-launches-digital-clinic"
+        },
+        {
+          "label": "FutureFemHealth, edição sobre Ennogen e Aspen",
+          "url": "https://www.futurefemhealth.com/p/two-more-major-womens-health-deals"
+        },
+        {
+          "label": "FutureFemHealth, edição sobre Natural Cycles e Mayne Pharma",
+          "url": "https://www.futurefemhealth.com/p/natural-cycles-new-smart-ring-mayne"
+        },
+        {
+          "label": "FutureFemHealth, edição sobre câncer de mama e Gates Foundation",
+          "url": "https://www.futurefemhealth.com/p/breast-cancer-milestone-gates-1bn"
+        },
+        {
+          "label": "Femtech Insider, Cinven compra a Theramex, 03/11/2026",
+          "url": "https://femtechinsider.com/cinven-to-acquire-womens-health-drugmaker-theramex-for-2-6b/"
+        },
+        {
+          "label": "Theramex, endereços (sede em Londres)",
+          "url": "https://www.theramex.com/locations/"
+        },
+        {
+          "label": "Femtech Insider, Ennogen compra negócio da Aspen, 03/11/2026",
+          "url": "https://femtechinsider.com/ennogen-acquires-aspens-european-womens-health-business-for-220m/"
+        },
+        {
+          "label": "Femtech Insider, Fertifa compra a Tuune, 06/11/2026",
+          "url": "https://femtechinsider.com/fertifa-acquires-tuune-to-expand-womens-health-benefits-platform/"
+        },
+        {
+          "label": "Dealroom, Fertifa e Tuune (sede)",
+          "url": "https://dealroom.co/news/169869-fertifa-buys-menopause-specialist-tuune-in-women-s-health-push/"
+        },
+        {
+          "label": "Femtech Insider, Helium Health, 09/11/2026",
+          "url": "https://femtechinsider.com/google-backs-helium-healths-ai-powered-maternal-healthcare-initiative/"
+        },
+        {
+          "label": "Femtech Insider, Eir Accelerator, 12/11/2026",
+          "url": "https://femtechinsider.com/eir-accelerator-selects-15-womens-health-startups-for-inaugural-cohort/"
+        },
+        {
+          "label": "Femtech Insider, Gedeon Richter compra a Mayne Pharma, 17/11/2026",
+          "url": "https://femtechinsider.com/gedeon-richter-to-acquire-mayne-pharma-for-a604m-expands-us-womens-health-business/"
+        },
+        {
+          "label": "Femtech Insider, Natural Cycles, 17/11/2026",
+          "url": "https://femtechinsider.com/natural-cycles-launches-smart-ring-nextgen-wearable-band/"
+        },
+        {
+          "label": "Femtech Insider, Béa Fertility, 17/11/2026",
+          "url": "https://femtechinsider.com/bea-at-home-fertility-care-with-medicated-cycles/"
+        },
+        {
+          "label": "tech.eu, Béa Fertility (sede)",
+          "url": "https://tech.eu/2023/07/31/bea-fertility-raises-ps25-million-to-launch-its-at-home-fertility-treatment-in-the-uk/"
+        },
+        {
+          "label": "News-Medical, Calla Lily Clinical Care, 17/11/2026 (não abriu, dados confirmados no FutureFemHealth)",
+          "url": "https://www.news-medical.net/news/20261117/Calla-Lily-Clinical-Care-awarded-Innovate-UK-grant-to-expand-Callavid-platform-for-vaginal-microbiome-health.aspx"
+        },
+        {
+          "label": "Femtech Insider, Therabody compra tecnologia da Embr Labs, 18/11/2026",
+          "url": "https://femtechinsider.com/therabody-acquires-embr-labs-thermal-technology-expands-womens-health-investment/"
+        },
+        {
+          "label": "FDA, aprovação do Wilserdly",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-new-hormone-therapy-early-stage-breast-cancer-more-20-years"
+        },
+        {
+          "label": "Femtech Insider, aprovação do Wilserdly",
+          "url": "https://femtechinsider.com/fda-approves-first-new-endocrine-therapy-for-early-stage-breast-cancer-in-20-years/"
+        },
+        {
+          "label": "Femtech Insider, Vire Health, 23/11/2026",
+          "url": "https://femtechinsider.com/vire-health-launches-womens-health-wearable-backed-by-oura-founders/"
+        },
+        {
+          "label": "The Next Web, Vire Health (sede)",
+          "url": "https://thenextweb.com/news/oura-founders-back-vire-healths-waist-worn-temperature-tracker-for-women"
+        },
+        {
+          "label": "Femtech Insider, Enya Health, 24/11/2026",
+          "url": "https://femtechinsider.com/enya-health-secures-funding-to-develop-womens-health-smart-ring/"
+        },
+        {
+          "label": "Tech Savvy, LaevaCare, 30/11/2026",
+          "url": "https://techsavvy.media/en/femtech-startup-gets-the-green-light-for-a-clinical-trial-in-the-delivery-room/"
+        },
+        {
+          "label": "Business Wire, Sapphiros e binx health formam a Onvaro, 04/11/2026",
+          "url": "https://www.businesswire.com/news/home/20261104492716/en/"
+        },
+        {
+          "label": "MedCity News, rodadas de novembro",
+          "url": "http://medcitynews.com/2026/11/4-notable-health-tech-funding-announcements-in-november-2/"
+        },
+        {
+          "label": "FemTech World, página inicial (bloqueada para leitura automatizada em novembro)",
+          "url": "https://www.femtechworld.co.uk/"
+        },
+        {
+          "label": "Contxto, healthtechs colombianas, 20/11/2026",
+          "url": "https://contxto.com/en/healthtech/three-colombian-healthtech-founders-arent-waiting-for-the-countrys-struggling-insurers-to-pay/"
+        },
+        {
+          "label": "El Tiempo, Salva Health",
+          "url": "https://www.eltiempo.com/salud/la-startup-colombiana-salva-health-lleva-su-tecnologia-para-detectar-riesgo-de-cancer-de-mama-a-competencia-global-como-funciona-su-dispositivo-3492546"
+        },
+        {
+          "label": "Jointly, Hormony no Startup World Cup, 25/09/2026",
+          "url": "https://news.jointly.mx/hormony-startup-chihuahua-startup-world-cup-silicon-valley-2026/"
+        },
+        {
+          "label": "GG North, FemTech 2026 na Baja Califórnia, 03/11/2026",
+          "url": "https://ggnorth.com/2026/11/femtech-2026-brings-medical-device-investors-to-baja/"
+        },
+        {
+          "label": "Startupi, Autris, 11/10/2026",
+          "url": "https://startupi.com.br/residuo-da-cadeia-do-cacau-e-transformado-em-insumo-biotecnologico-para-a-saude-feminina-na-amazonia/"
+        },
+        {
+          "label": "Ecossistema Startup, Neopausia vence prêmio",
+          "url": "https://ecosistemastartup.com/?p=125440"
+        },
+        {
+          "label": "Distrito, blog",
+          "url": "https://distrito.me/blog/"
+        },
+        {
+          "label": "Distrito, relatórios",
+          "url": "https://materiais.distrito.me/report"
+        },
+        {
+          "label": "Abstartups",
+          "url": "https://abstartups.com.br/"
+        },
+        {
+          "label": "startups.com.br, editoria Femtech",
+          "url": "https://startups.com.br/negocios/femtech/"
+        },
+        {
+          "label": "Startupi",
+          "url": "https://startupi.com.br/"
+        },
+        {
+          "label": "Exame, PME",
+          "url": "https://exame.com/pme/"
+        },
+        {
+          "label": "Exame, Negócios",
+          "url": "https://exame.com/negocios/"
+        },
+        {
+          "label": "NeoFeed",
+          "url": "https://neofeed.com.br/"
+        },
+        {
+          "label": "Brazil Journal",
+          "url": "https://braziljournal.com/"
+        },
+        {
+          "label": "Bloomberg Línea Brasil",
+          "url": "https://www.bloomberglinea.com.br/"
+        },
+        {
+          "label": "Contxto",
+          "url": "https://contxto.com/"
+        },
+        {
+          "label": "LAVCA",
+          "url": "https://lavca.org/"
+        }
+      ]
+    },
+    {
       "date": "2026-10-30",
       "title": "O capital migrou para menopausa e saúde hormonal, e o Brasil não apareceu",
       "lead": "Quinze movimentos novos no mundo entre 22/09 e 30/10, com a maior mudança desde a edição de 21/09: plataformas de saúde hormonal e menopausa (Allara, NABTA, Flouria) passaram a dividir o cheque com fertilidade e microbioma. No Brasil e na América Latina, nenhum movimento de femtech foi encontrado na janela.",
